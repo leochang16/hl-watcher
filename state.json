@@ -1,12 +1,24 @@
 {
  "addresses": {
   "0xdebbea84972174f44778a00521b1b5faa663abbb": {
-   "positions": {},
-   "summary": {
-    "accountValue": 0.0,
-    "totalNtlPos": 0.0
+   "positions": {
+    "ETH": {
+     "alerted": 104.0814,
+     "entryPx": 1656.65,
+     "lev": 25.0,
+     "liqPx": 3102.8784936504,
+     "notional": 172410.8391,
+     "peak": 104.0814,
+     "side": "SHORT",
+     "szi": -104.0814,
+     "uPnl": 15.61221
+    }
    },
-   "ts": 1796244303359,
+   "summary": {
+    "accountValue": 17344.124496,
+    "totalNtlPos": 172410.8391
+   },
+   "ts": 1796247913825,
    "v": 4
   }
  }
