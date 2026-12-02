@@ -3,22 +3,22 @@
   "0xdebbea84972174f44778a00521b1b5faa663abbb": {
    "positions": {
     "ETH": {
-     "alerted": 194.6951,
+     "alerted": 155.7573,
      "entryPx": 1656.4,
      "lev": 25.0,
-     "liqPx": 2414.1035003237,
-     "notional": 322960.23188,
+     "liqPx": 2614.3718727538,
+     "notional": 256236.33423,
      "peak": 194.6951,
      "side": "SHORT",
-     "szi": -194.6951,
-     "uPnl": -466.07474
+     "szi": -155.7573,
+     "uPnl": 1761.012295
     }
    },
    "summary": {
-    "accountValue": 31397.083689,
-    "totalNtlPos": 322960.23188
+    "accountValue": 25794.966453,
+    "totalNtlPos": 256236.33423
    },
-   "ts": 1796251523165,
+   "ts": 1796253929902,
    "v": 4
   }
  }
