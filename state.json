@@ -6,19 +6,19 @@
      "alerted": 27.77,
      "entryPx": 899.7902,
      "lev": 5.0,
-     "liqPx": 1028.1630701511,
-     "notional": 25165.174,
+     "liqPx": 1028.1704852101,
+     "notional": 24918.487536,
      "peak": 27.77,
      "side": "SHORT",
      "szi": -27.77,
-     "uPnl": -177.9974
+     "uPnl": 68.689064
     }
    },
    "summary": {
-    "accountValue": 4814.518881,
-    "totalNtlPos": 25165.174
+    "accountValue": 5061.421557,
+    "totalNtlPos": 24918.487536
    },
-   "ts": 1796397647912,
+   "ts": 1796400055324,
    "v": 4
   }
  }
