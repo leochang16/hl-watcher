@@ -1,24 +1,12 @@
 {
  "addresses": {
   "0xdebbea84972174f44778a00521b1b5faa663abbb": {
-   "positions": {
-    "ZEC": {
-     "alerted": 27.77,
-     "entryPx": 899.7902,
-     "lev": 5.0,
-     "liqPx": 1028.1704852101,
-     "notional": 24918.487536,
-     "peak": 27.77,
-     "side": "SHORT",
-     "szi": -27.77,
-     "uPnl": 68.689064
-    }
-   },
+   "positions": {},
    "summary": {
-    "accountValue": 5061.421557,
-    "totalNtlPos": 24918.487536
+    "accountValue": 0.0,
+    "totalNtlPos": 0.0
    },
-   "ts": 1796400055324,
+   "ts": 1796415644057,
    "v": 4
   }
  }
