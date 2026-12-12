@@ -1,12 +1,57 @@
 {
  "addresses": {
   "0xdebbea84972174f44778a00521b1b5faa663abbb": {
-   "positions": {},
-   "summary": {
-    "accountValue": 0.0,
-    "totalNtlPos": 0.0
+   "positions": {
+    "xyz:CRWV": {
+     "alerted": 2610.33,
+     "entryPx": 41.1413,
+     "lev": 10.0,
+     "liqPx": 43.1357163497,
+     "notional": 107180.1498,
+     "peak": 2610.33,
+     "side": "SHORT",
+     "szi": -2610.33,
+     "uPnl": 212.22033
+    },
+    "xyz:DRAM": {
+     "alerted": 7112.1,
+     "entryPx": 40.4592,
+     "lev": 20.0,
+     "liqPx": 59.7536367227,
+     "notional": 286973.235,
+     "peak": 7112.1,
+     "side": "SHORT",
+     "szi": -7112.1,
+     "uPnl": 776.6955
+    },
+    "xyz:ORCL": {
+     "alerted": 1828.634,
+     "entryPx": 97.903,
+     "lev": 10.0,
+     "liqPx": 102.680240985,
+     "notional": 178920.865096,
+     "peak": 1828.634,
+     "side": "SHORT",
+     "szi": -1828.634,
+     "uPnl": 108.216348
+    },
+    "xyz:XYZ100": {
+     "alerted": 11.953,
+     "entryPx": 26336.19,
+     "lev": 30.0,
+     "liqPx": 37926.9027217257,
+     "notional": 314208.511,
+     "peak": 11.953,
+     "side": "SHORT",
+     "szi": -11.953,
+     "uPnl": 588.0626
+    }
    },
-   "ts": 1797031043340,
+   "summary": {
+    "accountValue": 54800.167777,
+    "totalNtlPos": 887282.760896
+   },
+   "ts": 1797034654794,
    "v": 4
   }
  }
