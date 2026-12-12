@@ -3,55 +3,66 @@
   "0xdebbea84972174f44778a00521b1b5faa663abbb": {
    "positions": {
     "xyz:CBRS": {
-     "alerted": 1684.85,
-     "entryPx": 104.8588,
+     "alerted": 1720.6,
+     "entryPx": 104.8684,
      "lev": 10.0,
-     "liqPx": 114.2796296372,
-     "notional": 177263.0685,
-     "peak": 1684.85,
+     "liqPx": 114.2026869221,
+     "notional": 181643.742,
+     "peak": 1720.6,
      "side": "SHORT",
-     "szi": -1684.85,
-     "uPnl": -591.6814
+     "szi": -1720.6,
+     "uPnl": -1207.1649
     },
     "xyz:CRWV": {
      "alerted": 2610.33,
      "entryPx": 41.1413,
      "lev": 10.0,
-     "liqPx": 45.8680016225,
-     "notional": 107360.26257,
+     "liqPx": 45.8687097351,
+     "notional": 107441.1828,
      "peak": 2610.33,
      "side": "SHORT",
      "szi": -2610.33,
-     "uPnl": 32.10756
+     "uPnl": -48.81267
     },
     "xyz:DRAM": {
-     "alerted": 7112.1,
+     "alerted": 3605.7,
      "entryPx": 40.4592,
      "lev": 20.0,
-     "liqPx": 54.798000153,
-     "notional": 288061.3863,
+     "liqPx": 63.7394425387,
+     "notional": 146348.1516,
      "peak": 7112.1,
      "side": "SHORT",
-     "szi": -7112.1,
-     "uPnl": -311.4558
+     "szi": -3605.7,
+     "uPnl": -464.386699
     },
     "xyz:ORCL": {
-     "alerted": 1828.634,
-     "entryPx": 97.903,
+     "alerted": 3419.021,
+     "entryPx": 98.157,
      "lev": 10.0,
-     "liqPx": 106.5834458774,
-     "notional": 179778.494442,
-     "peak": 1828.634,
+     "liqPx": 104.9924589168,
+     "notional": 337067.604306,
+     "peak": 3419.021,
      "side": "SHORT",
-     "szi": -1828.634,
-     "uPnl": -749.412998
+     "szi": -3419.021,
+     "uPnl": -1464.621563
+    },
+    "xyz:XYZ100": {
+     "alerted": 13.1548,
+     "entryPx": 26359.94,
+     "lev": 30.0,
+     "liqPx": 19753.3556113564,
+     "notional": 346865.7664,
+     "peak": 13.1548,
+     "side": "LONG",
+     "szi": 13.1548,
+     "uPnl": 106.0015
     }
    },
    "summary": {
-    "accountValue": 83129.721969,
-    "totalNtlPos": 752463.211812
+    "accountValue": 101620.247383,
+    "totalNtlPos": 1119366.447106
    },
-   "ts": 1797047892255,
+   "ts": 1797079992927,
    "v": 4
   }
  }
