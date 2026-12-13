@@ -6,63 +6,63 @@
      "alerted": 2360.49,
      "entryPx": 105.3342,
      "lev": 10.0,
-     "liqPx": 113.5375060618,
-     "notional": 251958.7026,
+     "liqPx": 113.5381411805,
+     "notional": 251675.4438,
      "peak": 2360.49,
      "side": "SHORT",
      "szi": -2360.49,
-     "uPnl": -3318.3363
+     "uPnl": -3035.0775
     },
     "xyz:CRWV": {
      "alerted": 2610.33,
      "entryPx": 41.1413,
      "lev": 10.0,
-     "liqPx": 45.8872350279,
-     "notional": 109009.99113,
+     "liqPx": 45.8874835814,
+     "notional": 109002.16014,
      "peak": 2610.33,
      "side": "SHORT",
      "szi": -2610.33,
-     "uPnl": -1617.621
+     "uPnl": -1609.79001
     },
     "xyz:DRAM": {
      "alerted": 7194.4,
      "entryPx": 40.7176,
      "lev": 20.0,
-     "liqPx": 49.5064445336,
-     "notional": 295517.1744,
+     "liqPx": 49.4941209131,
+     "notional": 295538.7576,
      "peak": 7194.4,
      "side": "SHORT",
      "szi": -7194.4,
-     "uPnl": -2578.445499
+     "uPnl": -2600.028699
     },
     "xyz:ORCL": {
      "alerted": 4333.657,
      "entryPx": 98.35,
      "lev": 10.0,
-     "liqPx": 104.7688742723,
-     "notional": 430115.45725,
+     "liqPx": 104.7694650045,
+     "notional": 430145.792849,
      "peak": 4333.657,
      "side": "SHORT",
      "szi": -4333.657,
-     "uPnl": -3898.818774
+     "uPnl": -3929.154373
     },
     "xyz:XYZ100": {
      "alerted": 13.1548,
      "entryPx": 26359.94,
      "lev": 30.0,
-     "liqPx": 21665.9984085721,
-     "notional": 348233.8656,
+     "liqPx": 21667.7340504439,
+     "notional": 348141.782,
      "peak": 13.1548,
      "side": "LONG",
      "szi": 13.1548,
-     "uPnl": 1474.1007
+     "uPnl": 1382.0171
     }
    },
    "summary": {
-    "accountValue": 119145.99795,
-    "totalNtlPos": 1434835.19098
+    "accountValue": 119297.700063,
+    "totalNtlPos": 1434503.936389
    },
-   "ts": 1797151670253,
+   "ts": 1797155279610,
    "v": 4
   }
  }
