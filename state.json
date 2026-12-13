@@ -6,74 +6,74 @@
      "alerted": 2360.49,
      "entryPx": 105.3342,
      "lev": 10.0,
-     "liqPx": 113.520311,
-     "notional": 250660.4331,
+     "liqPx": 113.520942964,
+     "notional": 250188.3351,
      "peak": 2360.49,
      "side": "SHORT",
      "szi": -2360.49,
-     "uPnl": -2020.0668
+     "uPnl": -1547.9688
     },
     "xyz:CRWV": {
      "alerted": 2610.33,
      "entryPx": 41.1413,
      "lev": 10.0,
-     "liqPx": 45.8806153727,
-     "notional": 108420.05655,
+     "liqPx": 45.8808624617,
+     "notional": 107973.69012,
      "peak": 2610.33,
      "side": "SHORT",
      "szi": -2610.33,
-     "uPnl": -1027.68642
+     "uPnl": -581.31999
     },
     "xyz:DRAM": {
      "alerted": 7194.4,
      "entryPx": 40.7176,
      "lev": 20.0,
-     "liqPx": 49.2666489328,
-     "notional": 294092.6832,
+     "liqPx": 49.408385044,
+     "notional": 290048.913,
      "peak": 7194.4,
      "side": "SHORT",
-     "szi": -7194.4,
-     "uPnl": -1153.954299
+     "szi": -7107.3,
+     "uPnl": -656.687396
     },
     "xyz:MSFT": {
-     "alerted": 98.003,
+     "alerted": 62.704,
      "entryPx": 441.974,
      "lev": 20.0,
-     "liqPx": 1058.0706984629,
-     "notional": 43342.80678,
+     "liqPx": 1416.1697388271,
+     "notional": 27688.20528,
      "peak": 98.003,
      "side": "SHORT",
-     "szi": -98.003,
-     "uPnl": -28.00992
+     "szi": -62.704,
+     "uPnl": 25.344524
     },
     "xyz:ORCL": {
      "alerted": 4333.657,
      "entryPx": 98.35,
      "lev": 10.0,
-     "liqPx": 104.7641114079,
-     "notional": 429543.414526,
+     "liqPx": 104.7649572161,
+     "notional": 428564.008044,
      "peak": 4333.657,
      "side": "SHORT",
      "szi": -4333.657,
-     "uPnl": -3326.77605
+     "uPnl": -2347.369568
     },
     "xyz:XYZ100": {
      "alerted": 13.1548,
      "entryPx": 26359.94,
      "lev": 30.0,
-     "liqPx": 21641.8251146324,
-     "notional": 347602.4352,
+     "liqPx": 21560.6030062366,
+     "notional": 347326.1844,
      "peak": 13.1548,
      "side": "LONG",
      "szi": 13.1548,
-     "uPnl": 842.6703
+     "uPnl": 566.4195
     }
    },
    "summary": {
-    "accountValue": 124023.450776,
-    "totalNtlPos": 1473661.829356
+    "accountValue": 124592.614314,
+    "totalNtlPos": 1451789.335944
    },
-   "ts": 1797196442641,
+   "ts": 1797200051336,
    "v": 4
   }
  }
