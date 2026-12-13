@@ -6,63 +6,74 @@
      "alerted": 2360.49,
      "entryPx": 105.3342,
      "lev": 10.0,
-     "liqPx": 113.537712452,
-     "notional": 250754.8527,
+     "liqPx": 113.520311,
+     "notional": 250660.4331,
      "peak": 2360.49,
      "side": "SHORT",
      "szi": -2360.49,
-     "uPnl": -2114.4864
+     "uPnl": -2020.0668
     },
     "xyz:CRWV": {
      "alerted": 2610.33,
      "entryPx": 41.1413,
      "lev": 10.0,
-     "liqPx": 45.8877321287,
-     "notional": 108422.66688,
+     "liqPx": 45.8806153727,
+     "notional": 108420.05655,
      "peak": 2610.33,
      "side": "SHORT",
      "szi": -2610.33,
-     "uPnl": -1030.29675
+     "uPnl": -1027.68642
     },
     "xyz:DRAM": {
      "alerted": 7194.4,
      "entryPx": 40.7176,
      "lev": 20.0,
-     "liqPx": 49.4361893456,
-     "notional": 294668.2352,
+     "liqPx": 49.2666489328,
+     "notional": 294092.6832,
      "peak": 7194.4,
      "side": "SHORT",
      "szi": -7194.4,
-     "uPnl": -1729.506299
+     "uPnl": -1153.954299
+    },
+    "xyz:MSFT": {
+     "alerted": 98.003,
+     "entryPx": 441.974,
+     "lev": 20.0,
+     "liqPx": 1058.0706984629,
+     "notional": 43342.80678,
+     "peak": 98.003,
+     "side": "SHORT",
+     "szi": -98.003,
+     "uPnl": -28.00992
     },
     "xyz:ORCL": {
      "alerted": 4333.657,
      "entryPx": 98.35,
      "lev": 10.0,
-     "liqPx": 104.7700557722,
-     "notional": 429296.396077,
+     "liqPx": 104.7641114079,
+     "notional": 429543.414526,
      "peak": 4333.657,
      "side": "SHORT",
      "szi": -4333.657,
-     "uPnl": -3079.757601
+     "uPnl": -3326.77605
     },
     "xyz:XYZ100": {
      "alerted": 13.1548,
      "entryPx": 26359.94,
      "lev": 30.0,
-     "liqPx": 21598.7801946625,
-     "notional": 347707.6736,
+     "liqPx": 21641.8251146324,
+     "notional": 347602.4352,
      "peak": 13.1548,
      "side": "LONG",
      "szi": 13.1548,
-     "uPnl": 947.9087
+     "uPnl": 842.6703
     }
    },
    "summary": {
-    "accountValue": 122085.572828,
-    "totalNtlPos": 1430849.824457
+    "accountValue": 124023.450776,
+    "totalNtlPos": 1473661.829356
    },
-   "ts": 1797157686075,
+   "ts": 1797196442641,
    "v": 4
   }
  }
