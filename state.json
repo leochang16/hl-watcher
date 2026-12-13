@@ -3,66 +3,66 @@
   "0xdebbea84972174f44778a00521b1b5faa663abbb": {
    "positions": {
     "xyz:CBRS": {
-     "alerted": 2032.29,
-     "entryPx": 105.1298,
+     "alerted": 2360.49,
+     "entryPx": 105.3342,
      "lev": 10.0,
-     "liqPx": 113.836015257,
-     "notional": 216621.7911,
-     "peak": 2032.29,
+     "liqPx": 113.5361404958,
+     "notional": 251958.7026,
+     "peak": 2360.49,
      "side": "SHORT",
-     "szi": -2032.29,
-     "uPnl": -2967.5448
+     "szi": -2360.49,
+     "uPnl": -3318.3363
     },
     "xyz:CRWV": {
      "alerted": 2610.33,
      "entryPx": 41.1413,
      "lev": 10.0,
-     "liqPx": 45.8835839442,
-     "notional": 108869.03331,
+     "liqPx": 45.8850789404,
+     "notional": 109137.8973,
      "peak": 2610.33,
      "side": "SHORT",
      "szi": -2610.33,
-     "uPnl": -1476.66318
+     "uPnl": -1745.52717
     },
     "xyz:DRAM": {
      "alerted": 7194.4,
      "entryPx": 40.7176,
      "lev": 20.0,
-     "liqPx": 49.9683944841,
-     "notional": 295092.7048,
+     "liqPx": 49.5002632308,
+     "notional": 295653.868,
      "peak": 7194.4,
      "side": "SHORT",
      "szi": -7194.4,
-     "uPnl": -2153.975899
+     "uPnl": -2715.139099
     },
     "xyz:ORCL": {
      "alerted": 4333.657,
      "entryPx": 98.35,
      "lev": 10.0,
-     "liqPx": 104.7673859824,
-     "notional": 429721.094463,
+     "liqPx": 104.7681414835,
+     "notional": 430193.463076,
      "peak": 4333.657,
      "side": "SHORT",
      "szi": -4333.657,
-     "uPnl": -3504.455987
+     "uPnl": -3976.8246
     },
     "xyz:XYZ100": {
      "alerted": 13.1548,
      "entryPx": 26359.94,
      "lev": 30.0,
-     "liqPx": 21363.0168815353,
-     "notional": 348154.9368,
+     "liqPx": 21677.353687331,
+     "notional": 348194.4012,
      "peak": 13.1548,
      "side": "LONG",
      "szi": 13.1548,
-     "uPnl": 1395.1719
+     "uPnl": 1434.6363
     }
    },
    "summary": {
-    "accountValue": 119871.39269,
-    "totalNtlPos": 1398459.560473
+    "accountValue": 118744.523562,
+    "totalNtlPos": 1435138.332176
    },
-   "ts": 1797144452098,
+   "ts": 1797148060923,
    "v": 4
   }
  }
