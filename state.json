@@ -2,34 +2,23 @@
  "addresses": {
   "0xd5cdced12319e63668d5fbd6e9f14fbae195edf3": {
    "positions": {
-    "XMR": {
-     "alerted": 263.218,
-     "entryPx": 339.829,
-     "lev": 5.0,
-     "liqPx": 1552.0925921721,
-     "notional": 89902.1079,
-     "peak": 263.218,
-     "side": "SHORT",
-     "szi": -263.218,
-     "uPnl": -452.87357
-    },
     "xyz:GOLD": {
      "alerted": 16.4203,
      "entryPx": 3869.83,
      "lev": 20.0,
      "liqPx": null,
-     "notional": 60645.09399,
+     "notional": 60446.40836,
      "peak": 16.4203,
      "side": "LONG",
      "szi": 16.4203,
-     "uPnl": -2898.8145
+     "uPnl": -3097.50013
     }
    },
    "summary": {
-    "accountValue": 19993.970948000002,
-    "totalNtlPos": 150547.20189
+    "accountValue": 2851.910452,
+    "totalNtlPos": 60446.40836
    },
-   "ts": 1797242630935,
+   "ts": 1797246239814,
    "v": 4
   }
  }
