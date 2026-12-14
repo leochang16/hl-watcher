@@ -3,66 +3,66 @@
   "0xdebbea84972174f44778a00521b1b5faa663abbb": {
    "positions": {
     "xyz:CBRS": {
-     "alerted": 1980.04,
+     "alerted": 1691.84,
      "entryPx": 105.3342,
      "lev": 10.0,
-     "liqPx": 113.519030801,
-     "notional": 206025.4735,
+     "liqPx": 113.5191930015,
+     "notional": 181179.1456,
      "peak": 2360.49,
      "side": "SHORT",
-     "szi": -1940.89,
-     "uPnl": -1583.344885
+     "szi": -1691.84,
+     "uPnl": -2970.503826
     },
     "xyz:CRWV": {
-     "alerted": 2346.01,
+     "alerted": 2218.79,
      "entryPx": 41.1413,
      "lev": 10.0,
-     "liqPx": 45.8802338611,
-     "notional": 95686.52142,
+     "liqPx": 45.880303904,
+     "notional": 90378.20984,
      "peak": 2610.33,
      "side": "SHORT",
-     "szi": -2303.59,
-     "uPnl": -913.833825
+     "szi": -2173.18,
+     "uPnl": -970.759238
     },
     "xyz:DRAM": {
-     "alerted": 5080.3,
+     "alerted": 4801.3,
      "entryPx": 40.7176,
      "lev": 20.0,
-     "liqPx": 56.4698495127,
-     "notional": 201589.5931,
+     "liqPx": 59.827184565,
+     "notional": 191590.1136,
      "peak": 7194.4,
      "side": "SHORT",
-     "szi": -4969.3,
-     "uPnl": 748.395397
+     "szi": -4698.6,
+     "uPnl": -274.380468
     },
     "xyz:ORCL": {
-     "alerted": 3884.617,
+     "alerted": 3376.152,
      "entryPx": 98.35,
      "lev": 10.0,
-     "liqPx": 104.761518629,
-     "notional": 376903.652994,
+     "liqPx": 104.759461096,
+     "notional": 335927.124,
      "peak": 4333.657,
      "side": "SHORT",
-     "szi": -3813.039,
-     "uPnl": -1889.971827
+     "szi": -3376.152,
+     "uPnl": -3881.42779
     },
     "xyz:XYZ100": {
-     "alerted": 11.682,
+     "alerted": 7.3302,
      "entryPx": 26359.94,
      "lev": 30.0,
-     "liqPx": 19332.588368372,
-     "notional": 308217.888,
+     "liqPx": 13758.8988181237,
+     "notional": 194162.3376,
      "peak": 13.1548,
      "side": "LONG",
-     "szi": 11.682,
-     "uPnl": 281.045707
+     "szi": 7.3302,
+     "uPnl": 938.690922
     }
    },
    "summary": {
-    "accountValue": 103505.075341,
-    "totalNtlPos": 1188423.129014
+    "accountValue": 86204.666495,
+    "totalNtlPos": 993236.93064
    },
-   "ts": 1797207271140,
+   "ts": 1797210883357,
    "v": 4
   }
  }
