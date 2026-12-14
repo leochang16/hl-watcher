@@ -1,68 +1,35 @@
 {
  "addresses": {
-  "0xdebbea84972174f44778a00521b1b5faa663abbb": {
+  "0xd5cdced12319e63668d5fbd6e9f14fbae195edf3": {
    "positions": {
-    "xyz:CBRS": {
-     "alerted": 1052.6,
-     "entryPx": 105.3342,
-     "lev": 10.0,
-     "liqPx": 113.5165795662,
-     "notional": 111565.074,
-     "peak": 2360.49,
+    "XMR": {
+     "alerted": 263.218,
+     "entryPx": 339.829,
+     "lev": 5.0,
+     "liqPx": 1552.8223510447,
+     "notional": 91012.88786,
+     "peak": 263.218,
      "side": "SHORT",
-     "szi": -1052.6,
-     "uPnl": -690.277229
+     "szi": -263.218,
+     "uPnl": -1563.65353
     },
-    "xyz:CRWV": {
-     "alerted": 988.47,
-     "entryPx": 41.1413,
-     "lev": 10.0,
-     "liqPx": 45.8789907471,
-     "notional": 40636.0017,
-     "peak": 2610.33,
-     "side": "SHORT",
-     "szi": -988.47,
-     "uPnl": 30.939111
-    },
-    "xyz:DRAM": {
-     "alerted": 2284.3,
-     "entryPx": 40.7176,
+    "xyz:GOLD": {
+     "alerted": 16.4203,
+     "entryPx": 3869.83,
      "lev": 20.0,
-     "liqPx": 97.2990566832,
-     "notional": 91970.4866,
-     "peak": 7194.4,
-     "side": "SHORT",
-     "szi": -2284.3,
-     "uPnl": 1040.735632
-    },
-    "xyz:ORCL": {
-     "alerted": 1741.145,
-     "entryPx": 98.35,
-     "lev": 10.0,
-     "liqPx": 104.7563121536,
-     "notional": 171852.752645,
-     "peak": 4333.657,
-     "side": "SHORT",
-     "szi": -1741.145,
-     "uPnl": -610.550477
-    },
-    "xyz:XYZ100": {
-     "alerted": 7.3302,
-     "entryPx": 26359.94,
-     "lev": 30.0,
-     "liqPx": 7825.8618692049,
-     "notional": 193034.7678,
-     "peak": 13.1548,
+     "liqPx": null,
+     "notional": 60848.70571,
+     "peak": 16.4203,
      "side": "LONG",
-     "szi": 7.3122,
-     "uPnl": 285.600078
+     "szi": 16.4203,
+     "uPnl": -2695.20278
     }
    },
    "summary": {
-    "accountValue": 51572.204998,
-    "totalNtlPos": 609059.082745
+    "accountValue": 19098.557461,
+    "totalNtlPos": 151861.59357
    },
-   "ts": 1797213294727,
+   "ts": 1797221396324,
    "v": 4
   }
  }
