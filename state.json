@@ -6,30 +6,30 @@
      "alerted": 263.218,
      "entryPx": 339.829,
      "lev": 5.0,
-     "liqPx": 1552.9807147618,
-     "notional": 90907.60066,
+     "liqPx": 1553.3397741485,
+     "notional": 90214.284448,
      "peak": 263.218,
      "side": "SHORT",
      "szi": -263.218,
-     "uPnl": -1458.36633
+     "uPnl": -765.050118
     },
     "xyz:GOLD": {
      "alerted": 16.4203,
      "entryPx": 3869.83,
      "lev": 20.0,
      "liqPx": null,
-     "notional": 60897.96661,
+     "notional": 61004.69856,
      "peak": 16.4203,
      "side": "LONG",
      "szi": 16.4203,
-     "uPnl": -2645.94188
+     "uPnl": -2539.20993
     }
    },
    "summary": {
-    "accountValue": 19252.291667,
-    "totalNtlPos": 151805.56727
+    "accountValue": 20050.095312,
+    "totalNtlPos": 151218.983008
    },
-   "ts": 1797228617835,
+   "ts": 1797232228000,
    "v": 4
   }
  }
