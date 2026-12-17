@@ -7,29 +7,29 @@
      "entryPx": 3869.83,
      "lev": 20.0,
      "liqPx": null,
-     "notional": 60485.81708,
+     "notional": 60305.19378,
      "peak": 16.4203,
      "side": "LONG",
      "szi": 16.4203,
-     "uPnl": -3058.09141
+     "uPnl": -3238.71471
     },
     "xyz:SP500": {
      "alerted": 254.836,
      "entryPx": 6967.41,
      "lev": 25.0,
-     "liqPx": 6756.7959742855,
-     "notional": 1789738.7116,
+     "liqPx": 6756.840282996,
+     "notional": 1792108.6864,
      "peak": 254.836,
      "side": "LONG",
      "szi": 254.836,
-     "uPnl": 14191.5849
+     "uPnl": 16561.5597
     }
    },
    "summary": {
-    "accountValue": 88400.263967,
-    "totalNtlPos": 1850224.52868
+    "accountValue": 90578.05925,
+    "totalNtlPos": 1852413.88018
    },
-   "ts": 1797492129101,
+   "ts": 1797495738927,
    "v": 4
   }
  }
