@@ -7,18 +7,18 @@
      "entryPx": 3869.83,
      "lev": 20.0,
      "liqPx": null,
-     "notional": 60313.40393,
+     "notional": 60326.54017,
      "peak": 16.4203,
      "side": "LONG",
      "szi": 16.4203,
-     "uPnl": -3230.50456
+     "uPnl": -3217.36832
     }
    },
    "summary": {
-    "accountValue": 3031.072506,
-    "totalNtlPos": 60313.40393
+    "accountValue": 3043.832126,
+    "totalNtlPos": 60326.54017
    },
-   "ts": 1797577943443,
+   "ts": 1797581552770,
    "v": 4
   }
  }
