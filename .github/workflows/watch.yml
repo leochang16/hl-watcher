@@ -1,8 +1,9 @@
 name: HL Position Watcher
 
 on:
-  schedule:
-    - cron: '37 * * * *'      # 迴圈跑完或中斷時，由排程把下一輪接上
+  # 2026-12-24 停用：排程已關閉，只留手動觸發。要恢復就把下面兩行取消註解。
+  # schedule:
+  #   - cron: '37 * * * *'      # 迴圈跑完或中斷時，由排程把下一輪接上
   workflow_dispatch:
 
 concurrency:
