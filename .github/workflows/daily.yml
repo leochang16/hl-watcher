@@ -1,8 +1,9 @@
 name: HL Daily Summary
 
 on:
-  schedule:
-    - cron: '0 0 * * *'      # 00:00 UTC = 台北 08:00
+  # 2026-12-24 停用：排程已關閉，只留手動觸發。要恢復就把下面兩行取消註解。
+  # schedule:
+  #   - cron: '0 0 * * *'      # 00:00 UTC = 台北 08:00
   workflow_dispatch:
 
 concurrency:
